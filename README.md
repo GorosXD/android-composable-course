@@ -24,4 +24,7 @@ We will explore:
 - `Text`
 - `Image`
 
+### 4. res
+- `strings.xml`
+
 Through these topics, we will learn how to structure layouts, create reusable UI components, and preview our designs directly in Android Studio.
